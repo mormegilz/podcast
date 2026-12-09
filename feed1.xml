@@ -3,7 +3,7 @@
      xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
      xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Guida a Weird Wizard by Mormegil</title>
+    <title>Guida al "Weird Wizard" by Mormegil</title>
     <link>https://github.com/mormegilz/podcast</link>
     <atom:link href="https://github.com/mormegilz/podcast/raw/refs/heads/main/feed1.xml" rel="self" type="application/rss+xml" />
     <description>Podcast in italiano dedicato al gioco di ruolo Shadow of the Weird Wizard: regole, consigli per il tavolo e approfondimenti a cura di Mormegil.</description>
