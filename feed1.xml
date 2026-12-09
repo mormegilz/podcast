@@ -8,7 +8,7 @@
     <atom:link href="https://github.com/mormegilz/podcast/raw/refs/heads/main/feed1.xml" rel="self" type="application/rss+xml" />
     <description>Podcast in italiano dedicato al gioco di ruolo Shadow of the Weird Wizard: regole, consigli per il tavolo e approfondimenti a cura di Mormegil.</description>
     <language>it</language>
-    <itunes:author>Mormegil</itunes:author>
+    <itunes:author>Mormegil (letto con AI)</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Leisure">
