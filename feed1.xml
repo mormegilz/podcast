@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Guida a Weird Wizard by Mormegil</title>
+    <link>https://github.com/mormegilz/podcast</link>
+    <description>Podcast in italiano dedicato al gioco di ruolo Shadow of the Weird Wizard: regole, consigli per il tavolo e approfondimenti a cura di Mormegil.</description>
+    <language>it</language>
+    <itunes:author>Mormegil</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+
+    <item>
+      <title>Episodio 1</title>
+      <guid>https://github.com/mormegilz/podcast/raw/refs/heads/main/ep01.mp3</guid>
+      <pubDate>Wed, 09 Dec 2026 01:48:00 +0100</pubDate>
+      <enclosure url="https://github.com/mormegilz/podcast/raw/refs/heads/main/ep01.mp3" length="0" type="audio/mpeg" />
+    </item>
+
+    <item>
+      <title>Episodio 2</title>
+      <guid>https://github.com/mormegilz/podcast/raw/refs/heads/main/ep02.mp3</guid>
+      <pubDate>Wed, 09 Dec 2026 02:48:00 +0100</pubDate>
+      <enclosure url="https://github.com/mormegilz/podcast/raw/refs/heads/main/ep02.mp3" length="0" type="audio/mpeg" />
+    </item>
+
+  </channel>
+</rss>
