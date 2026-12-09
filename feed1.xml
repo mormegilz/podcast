@@ -21,7 +21,7 @@
       <guid>https://github.com/mormegilz/podcast/raw/refs/heads/main/ep01.mp3</guid>
       <pubDate>Wed, 09 Dec 2026 01:48:00 +0100</pubDate>
       <enclosure url="https://github.com/mormegilz/podcast/raw/refs/heads/main/ep01.mp3" length="0" type="audio/mpeg" />
-      <itunes:duration>00:25:00</itunes:duration>
+      <itunes:duration>00:17:09</itunes:duration>
     </item>
 
     <item>
@@ -29,7 +29,7 @@
       <guid>https://github.com/mormegilz/podcast/raw/refs/heads/main/ep02.mp3</guid>
       <pubDate>Wed, 09 Dec 2026 02:48:00 +0100</pubDate>
       <enclosure url="https://github.com/mormegilz/podcast/raw/refs/heads/main/ep02.mp3" length="0" type="audio/mpeg" />
-      <itunes:duration>00:30:00</itunes:duration>
+      <itunes:duration>00:15:08</itunes:duration>
     </item>
 
   </channel>
