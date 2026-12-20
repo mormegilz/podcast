@@ -20,32 +20,40 @@
       <title>Episodio 0</title>
       <guid>https://github.com/mormegilz/podcast/raw/refs/heads/main/ep00.mp3</guid>
       <pubDate>Wed, 09 Dec 2026 00:48:00 +0100</pubDate>
-      <enclosure url="https://github.com/mormegilz/podcast/raw/refs/heads/main/ep00.mp3" length="4847533" type="audio/mpeg" />
-      <itunes:duration>00:03:21</itunes:duration>
+      <enclosure url="https://github.com/mormegilz/podcast/raw/refs/heads/main/ep00.mp3" length="5265074" type="audio/mpeg" />
+      <itunes:duration>00:03:39</itunes:duration>
     </item>
        
     <item>
       <title>Episodio 1</title>
       <guid>https://github.com/mormegilz/podcast/raw/refs/heads/main/ep01.mp3</guid>
       <pubDate>Wed, 09 Dec 2026 01:48:00 +0100</pubDate>
-      <enclosure url="https://github.com/mormegilz/podcast/raw/refs/heads/main/ep01.mp3" length="24674472" type="audio/mpeg" />
-      <itunes:duration>00:17:08</itunes:duration>
+      <enclosure url="https://github.com/mormegilz/podcast/raw/refs/heads/main/ep01.mp3" length="28634844" type="audio/mpeg" />
+      <itunes:duration>00:19:53</itunes:duration>
     </item>
 
     <item>
       <title>Episodio 2</title>
       <guid>https://github.com/mormegilz/podcast/raw/refs/heads/main/ep02.mp3</guid>
       <pubDate>Wed, 09 Dec 2026 02:48:00 +0100</pubDate>
-      <enclosure url="https://github.com/mormegilz/podcast/raw/refs/heads/main/ep02.mp3" length="21926599" type="audio/mpeg" />
-      <itunes:duration>00:15:13</itunes:duration>
+      <enclosure url="https://github.com/mormegilz/podcast/raw/refs/heads/main/ep02.mp3" length="24929636" type="audio/mpeg" />
+      <itunes:duration>00:17:18</itunes:duration>
     </item>
 
     <item>
       <title>Episodio 3</title>
       <guid>https://github.com/mormegilz/podcast/raw/refs/heads/main/ep03.mp3</guid>
       <pubDate>Wed, 09 Dec 2026 03:48:00 +0100</pubDate>
-      <enclosure url="https://github.com/mormegilz/podcast/raw/refs/heads/main/ep03.mp3" length="31073636" type="audio/mpeg" />
-      <itunes:duration>00:21:34</itunes:duration>
+      <enclosure url="https://github.com/mormegilz/podcast/raw/refs/heads/main/ep03.mp3" length="35011439" type="audio/mpeg" />
+      <itunes:duration>00:24:18</itunes:duration>
+    </item>
+
+    <item>
+      <title>Episodio 4</title>
+      <guid>https://github.com/mormegilz/podcast/raw/refs/heads/main/ep04.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 15:01:41 +0000</pubDate>
+      <enclosure url="https://github.com/mormegilz/podcast/raw/refs/heads/main/ep04.mp3" length="42967919" type="audio/mpeg" />
+      <itunes:duration>00:29:50</itunes:duration>
     </item>
 
   </channel>
