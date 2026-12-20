@@ -9,7 +9,10 @@
     <description>Podcast in italiano dedicato al gioco di ruolo Shadow of the Weird Wizard: regole, consigli per il tavolo e approfondimenti a cura di Dramatis Persona.</description>
     <language>it</language>
     <itunes:author>Dramatis Persona (letto con AI)</itunes:author>
-    <itunes:email>yewif71563@diycharm.com</itunes:email>
+    <itunes:owner>
+      <itunes:name>Dramatis Persona</itunes:name>
+      <itunes:email>yewif71563@diycharm.com</itunes:email>
+    </itunes:owner>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:category text="Leisure">
