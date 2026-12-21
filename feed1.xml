@@ -54,10 +54,10 @@
 
     <item>
       <title>Episodio 4</title>
-      <guid isPermaLink="false">63ef472cf8927d9170b9ccae6878a5a348dadb1564fffd3dab9bc98b70ec51cd</guid>
+      <guid isPermaLink="false">116c86023a68e3092dd8a06812f06a1fc9dda9dc2afe6f0c01c83ff02e1eeb02</guid>
       <pubDate>Sun, 20 Dec 2026 15:01:41 +0000</pubDate>
-      <enclosure url="https://github.com/mormegilz/podcast/raw/refs/heads/main/ep04.mp3" length="44888953" type="audio/mpeg" />
-      <itunes:duration>00:31:10</itunes:duration>
+      <enclosure url="https://github.com/mormegilz/podcast/raw/refs/heads/main/ep04.mp3" length="45110889" type="audio/mpeg" />
+      <itunes:duration>00:31:19</itunes:duration>
     </item>
 
   </channel>
