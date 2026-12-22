@@ -76,5 +76,13 @@
       <itunes:duration>00:22:38</itunes:duration>
     </item>
 
+    <item>
+      <title>Episodio 7</title>
+      <guid isPermaLink="false">d80a0f3308db8e90e89f444d7abb794df78a7f08c275c695d002887ab5f7d667</guid>
+      <pubDate>Tue, 22 Dec 2026 15:29:54 +0000</pubDate>
+      <enclosure url="https://github.com/mormegilz/podcast/raw/refs/heads/main/ep07.mp3" length="40551790" type="audio/mpeg" />
+      <itunes:duration>00:28:09</itunes:duration>
+    </item>
+
   </channel>
 </rss>
