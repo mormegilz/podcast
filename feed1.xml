@@ -68,5 +68,13 @@
       <itunes:duration>00:22:05</itunes:duration>
     </item>
 
+    <item>
+      <title>Episodio 6</title>
+      <guid isPermaLink="false">dc91313a766154990abe7c9710627130adc5ec0979a234179702fed8023ce66d</guid>
+      <pubDate>Tue, 22 Dec 2026 12:44:00 +0000</pubDate>
+      <enclosure url="https://github.com/mormegilz/podcast/raw/refs/heads/main/ep06.mp3" length="32615373" type="audio/mpeg" />
+      <itunes:duration>00:22:38</itunes:duration>
+    </item>
+
   </channel>
 </rss>
