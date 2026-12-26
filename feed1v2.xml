@@ -92,5 +92,13 @@
       <itunes:duration>00:21:49</itunes:duration>
     </item>
 
+    <item>
+      <title>Episodio 9</title>
+      <guid isPermaLink="false">b9fb9d3df8b1fae3ff159dcd5cd2966d64678951a57cac54ccbe55cd45ce89a7</guid>
+      <pubDate>Wed, 23 Dec 2026 13:39:03 +0000</pubDate>
+      <enclosure url="https://github.com/mormegilz/podcast/raw/refs/heads/main/ep09.mp3" length="34368920" type="audio/mpeg" />
+      <itunes:duration>00:23:52</itunes:duration>
+    </item>
+
   </channel>
 </rss>
