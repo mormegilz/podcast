@@ -100,5 +100,13 @@
       <itunes:duration>00:23:52</itunes:duration>
     </item>
 
+    <item>
+      <title>Episodio 10</title>
+      <guid isPermaLink="false">88d66a47fa6416bb2794fdfb0b76fcd44e9498738bbbcf25ed8b9671ab70cc04</guid>
+      <pubDate>Sat, 26 Dec 2026 21:24:07 +0000</pubDate>
+      <enclosure url="https://github.com/mormegilz/podcast/raw/refs/heads/main/ep10.mp3" length="34550733" type="audio/mpeg" />
+      <itunes:duration>00:23:59</itunes:duration>
+    </item>
+
   </channel>
 </rss>
